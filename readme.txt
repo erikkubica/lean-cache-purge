@@ -4,7 +4,7 @@ Tags: nginx, cache, fastcgi, purge, performance
 Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.1.0
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -86,6 +86,11 @@ Example for a key with currency cookies, `$scheme$request_method$host$request_ur
 `add_filter( 'lean_cache_purge_variants', fn() => array( '|', '|EUR', '|USD' ) );`
 
 == Changelog ==
+
+= 1.1.0 =
+* Status and Settings tabs.
+* Settings link on the Plugins screen.
+* Translations for 17 locales.
 
 = 1.0.0 =
 * First release.

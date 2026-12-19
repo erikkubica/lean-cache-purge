@@ -2,7 +2,7 @@
     "name": "erikkubica/lean-cache-purge",
     "description": "Purges the nginx FastCGI page cache when content changes. No nags, no bloat.",
     "type": "wordpress-plugin",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "license": "GPL-2.0-or-later",
     "authors": [
         {

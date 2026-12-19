@@ -1,0 +1,204 @@
+# Copyright (C) 2026 Erik Kubica NetLime
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Lean Cache Purge 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/erikkubica/lean-cache-purge/issues\n"
+"Last-Translator: Erik Kubica NetLime\n"
+"Language-Team: French (France)\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-19T18:20:40+01:00\n"
+"PO-Revision-Date: 2026-12-19 12:00+0100\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: WP-CLI 3.0.1\n"
+"X-Domain: lean-cache-purge\n"
+
+#. Plugin Name of the plugin
+#: lean-cache-purge.php:3
+msgid "Lean Cache Purge"
+msgstr "Lean Cache Purge"
+
+#. Plugin URI of the plugin
+#: lean-cache-purge.php:4
+msgid "https://github.com/erikkubica/lean-cache-purge"
+msgstr "https://github.com/erikkubica/lean-cache-purge"
+
+#. Description of the plugin
+#: lean-cache-purge.php:5
+msgid "Purges the nginx FastCGI page cache when content changes. No nags, no bloat."
+msgstr "Vide le cache de pages FastCGI de nginx lorsque le contenu change. Sans notifications intrusives, sans superflu."
+
+#. Author of the plugin
+#: lean-cache-purge.php:9
+msgid "Erik Kubica NetLime"
+msgstr "Erik Kubica NetLime"
+
+#. Author URI of the plugin
+#: lean-cache-purge.php:10
+msgid "https://erik-kubica.dev"
+msgstr "https://erik-kubica.dev"
+
+#: includes/class-admin.php:27
+#: includes/class-admin.php:242
+msgid "Settings"
+msgstr "Réglages"
+
+#: includes/class-admin.php:72
+msgid "Cache purged"
+msgstr "Cache vidé"
+
+#: includes/class-admin.php:72
+msgid "Purge cache"
+msgstr "Vider le cache"
+
+#: includes/class-admin.php:74
+msgid "Purge the entire page cache"
+msgstr "Vider tout le cache de pages"
+
+#: includes/class-admin.php:82
+msgid "Purge this page"
+msgstr "Vider cette page"
+
+#: includes/class-admin.php:106
+msgid "Sorry, you are not allowed to do that."
+msgstr "Désolé, vous n’avez pas l’autorisation d’effectuer cette action."
+
+#: includes/class-admin.php:126
+msgid "Page cache purged."
+msgstr "Cache de pages vidé."
+
+#: includes/class-admin.php:145
+#: includes/class-admin.php:208
+msgid "Page cache"
+msgstr "Cache de pages"
+
+#: includes/class-admin.php:155
+msgid "Cache path"
+msgstr "Chemin du cache"
+
+#: includes/class-admin.php:155
+msgid "Directory from nginx fastcgi_cache_path."
+msgstr "Répertoire défini par fastcgi_cache_path de nginx."
+
+#: includes/class-admin.php:156
+msgid "Levels"
+msgstr "Niveaux"
+
+#: includes/class-admin.php:156
+msgid "The levels= value from fastcgi_cache_path, e.g. 1:2."
+msgstr "La valeur levels= de fastcgi_cache_path, par ex. 1:2."
+
+#: includes/class-admin.php:157
+msgid "Cache key"
+msgstr "Clé de cache"
+
+#: includes/class-admin.php:157
+msgid "Supports $scheme, $request_method, $host, $http_host, $request_uri and $uri."
+msgstr "Prend en charge $scheme, $request_method, $host, $http_host, $request_uri et $uri."
+
+#: includes/class-admin.php:158
+msgid "Key variants"
+msgstr "Variantes de clé"
+
+#: includes/class-admin.php:158
+msgid "Optional suffixes appended to the key, one per line, for keys that include cookies. The key without suffix is always purged."
+msgstr "Suffixes facultatifs ajoutés à la clé, un par ligne, pour les clés qui contiennent des cookies. La clé sans suffixe est toujours vidée."
+
+#: includes/class-admin.php:159
+msgid "Purge mode"
+msgstr "Mode de vidage"
+
+#: includes/class-admin.php:159
+msgid "Always purge the entire cache instead of single URLs"
+msgstr "Toujours vider tout le cache au lieu des URL individuelles"
+
+#: includes/class-admin.php:211
+msgid "Status"
+msgstr "État"
+
+#: includes/class-admin.php:214
+msgid "Cache path not found. Purging is disabled."
+msgstr "Chemin du cache introuvable. Le vidage est désactivé."
+
+#: includes/class-admin.php:216
+msgid "Cache path is not writable by PHP."
+msgstr "Le chemin du cache n’est pas accessible en écriture par PHP."
+
+#: includes/class-admin.php:218
+msgid "Ready"
+msgstr "Prêt"
+
+#: includes/class-admin.php:222
+msgid "Cached files"
+msgstr "Fichiers en cache"
+
+#: includes/class-admin.php:223
+msgid "Last purge"
+msgstr "Dernier vidage"
+
+#. translators: 1: date and time, 2: number of URLs or "entire cache", 3: number of files deleted
+#: includes/class-admin.php:227
+#, php-format
+msgid "%1$s: %2$s, %3$d files deleted"
+msgstr "%1$s : %2$s, fichiers supprimés : %3$d"
+
+#: includes/class-admin.php:227
+msgid "entire cache"
+msgstr "tout le cache"
+
+#. translators: %d: number of URLs
+#: includes/class-admin.php:227
+#, php-format
+msgid "%d URL"
+msgid_plural "%d URLs"
+msgstr[0] "%d URL"
+msgstr[1] "%d URL"
+
+#: includes/class-admin.php:233
+msgid "Purged hosts"
+msgstr "Hôtes vidés"
+
+#: includes/class-admin.php:239
+msgid "Purge entire cache"
+msgstr "Vider tout le cache"
+
+#. translators: %s: constant name
+#: includes/class-admin.php:267
+#, php-format
+msgid "Set by the %s constant."
+msgstr "Défini par la constante %s."
+
+#: includes/class-admin.php:287
+msgid "Page cache purging"
+msgstr "Vidage du cache de pages"
+
+#. translators: %s: directory
+#: includes/class-admin.php:302
+#, php-format
+msgid "The nginx cache directory %s is writable by PHP."
+msgstr "Le répertoire de cache nginx %s est accessible en écriture par PHP."
+
+#. translators: %s: directory
+#: includes/class-admin.php:304
+#, php-format
+msgid "The nginx cache directory %s does not exist or is not writable by PHP, so changed pages stay cached until they expire."
+msgstr "Le répertoire de cache nginx %s n’existe pas ou n’est pas accessible en écriture par PHP : les pages modifiées restent donc en cache jusqu’à leur expiration."
+
+#: includes/class-admin.php:306
+msgid "The page cache can be purged"
+msgstr "Le cache de pages peut être vidé"
+
+#: includes/class-admin.php:306
+msgid "The page cache cannot be purged"
+msgstr "Le cache de pages ne peut pas être vidé"
+
+#: includes/class-admin.php:309
+msgid "Performance"
+msgstr "Performance"
+
+#: includes/class-admin.php:313
+msgid "Page cache settings"
+msgstr "Réglages du cache de pages"

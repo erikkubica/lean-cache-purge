@@ -206,6 +206,19 @@ class Admin {
 		?>
 		<div class="wrap">
 			<h1><?php esc_html_e( 'Page cache', 'lean-cache-purge' ); ?></h1>
+			<?php
+			$tab = isset( $_GET['tab'] ) && 'settings' === $_GET['tab'] ? 'settings' : 'status'; // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Navigation only.
+			echo '<nav class="nav-tab-wrapper wp-clearfix">';
+			foreach ( array(
+				'status'   => __( 'Status', 'lean-cache-purge' ),
+				'settings' => __( 'Settings', 'lean-cache-purge' ),
+			) as $slug => $label ) {
+				$url = admin_url( 'tools.php?page=' . self::PAGE . ( 'settings' === $slug ? '&tab=settings' : '' ) );
+				printf( '<a href="%s" class="nav-tab%s"%s>%s</a>', esc_url( $url ), $tab === $slug ? ' nav-tab-active' : '', $tab === $slug ? ' aria-current="page"' : '', esc_html( $label ) );
+			}
+			echo '</nav>';
+			if ( 'status' === $tab ) :
+				?>
 			<table class="widefat striped" style="max-width:50em;margin:1em 0">
 				<tbody>
 					<tr><th><?php esc_html_e( 'Status', 'lean-cache-purge' ); ?></th><td>
@@ -238,8 +251,7 @@ class Admin {
 				<?php wp_nonce_field( 'lean_cache_purge' ); ?>
 				<?php submit_button( __( 'Purge entire cache', 'lean-cache-purge' ), 'secondary', 'submit', false ); ?>
 			</form>
-
-			<h2><?php esc_html_e( 'Settings', 'lean-cache-purge' ); ?></h2>
+			<?php else : ?>
 			<form method="post" action="options.php">
 				<?php settings_fields( self::PAGE ); ?>
 				<table class="form-table" role="presentation">
@@ -254,7 +266,7 @@ class Admin {
 							echo '<label><input type="checkbox" value="1" ' . $attr . checked( (bool) $value, true, false ) . ' /> ' . esc_html( $field[1] ) . '</label>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped above.
 						} elseif ( 'variants' === $name ) {
 							$value = is_array( $value ) ? implode( "\n", array_filter( $value, 'strlen' ) ) : $value;
-							echo '<textarea rows="4" class="large-text code" ' . $attr . '>' . esc_textarea( $value ) . '</textarea>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped above.
+							echo '<textarea rows="3" cols="50" class="regular-text code" ' . $attr . '>' . esc_textarea( $value ) . '</textarea>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped above.
 						} else {
 							$default = Cache::defaults()[ $name ];
 							echo '<input type="text" class="regular-text code" value="' . esc_attr( $value ) . '" placeholder="' . esc_attr( $default ) . '" ' . $attr . ' />'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped above.
@@ -272,6 +284,7 @@ class Admin {
 				</table>
 				<?php submit_button(); ?>
 			</form>
+			<?php endif; ?>
 		</div>
 		<?php
 	}

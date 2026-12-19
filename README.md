@@ -83,5 +83,10 @@ Example for a key with currency cookies, `$scheme$request_method$host$request_ur
 `add_filter( 'lean_cache_purge_variants', fn() => array( '|', '|EUR', '|USD' ) );`
 
 ## Changelog
+### 1.1.0
+* Status and Settings tabs.
+* Settings link on the Plugins screen.
+* Translations for 17 locales.
+
 ### 1.0.0
 * First release.

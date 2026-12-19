@@ -1,0 +1,205 @@
+# Copyright (C) 2026 Erik Kubica NetLime
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Lean Cache Purge 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/erikkubica/lean-cache-purge/issues\n"
+"Last-Translator: Erik Kubica NetLime\n"
+"Language-Team: Slovak\n"
+"Language: sk_SK\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-19T18:20:40+01:00\n"
+"PO-Revision-Date: 2026-12-19 12:00+0100\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+"X-Generator: WP-CLI 3.0.1\n"
+"X-Domain: lean-cache-purge\n"
+
+#. Plugin Name of the plugin
+#: lean-cache-purge.php:3
+msgid "Lean Cache Purge"
+msgstr "Lean Cache Purge"
+
+#. Plugin URI of the plugin
+#: lean-cache-purge.php:4
+msgid "https://github.com/erikkubica/lean-cache-purge"
+msgstr "https://github.com/erikkubica/lean-cache-purge"
+
+#. Description of the plugin
+#: lean-cache-purge.php:5
+msgid "Purges the nginx FastCGI page cache when content changes. No nags, no bloat."
+msgstr "Vymaže nginx FastCGI cache stránok pri zmene obsahu. Žiadne otravné upozornenia, nič zbytočné."
+
+#. Author of the plugin
+#: lean-cache-purge.php:9
+msgid "Erik Kubica NetLime"
+msgstr "Erik Kubica NetLime"
+
+#. Author URI of the plugin
+#: lean-cache-purge.php:10
+msgid "https://erik-kubica.dev"
+msgstr "https://erik-kubica.dev"
+
+#: includes/class-admin.php:27
+#: includes/class-admin.php:242
+msgid "Settings"
+msgstr "Nastavenia"
+
+#: includes/class-admin.php:72
+msgid "Cache purged"
+msgstr "Cache vymazaná"
+
+#: includes/class-admin.php:72
+msgid "Purge cache"
+msgstr "Vymazať cache"
+
+#: includes/class-admin.php:74
+msgid "Purge the entire page cache"
+msgstr "Vymazať celú cache stránok"
+
+#: includes/class-admin.php:82
+msgid "Purge this page"
+msgstr "Vymazať túto stránku"
+
+#: includes/class-admin.php:106
+msgid "Sorry, you are not allowed to do that."
+msgstr "Ľutujeme, ale na túto akciu nemáte oprávnenie."
+
+#: includes/class-admin.php:126
+msgid "Page cache purged."
+msgstr "Cache stránok bola vymazaná."
+
+#: includes/class-admin.php:145
+#: includes/class-admin.php:208
+msgid "Page cache"
+msgstr "Cache stránok"
+
+#: includes/class-admin.php:155
+msgid "Cache path"
+msgstr "Cesta ku cache"
+
+#: includes/class-admin.php:155
+msgid "Directory from nginx fastcgi_cache_path."
+msgstr "Adresár z nginx fastcgi_cache_path."
+
+#: includes/class-admin.php:156
+msgid "Levels"
+msgstr "Úrovne"
+
+#: includes/class-admin.php:156
+msgid "The levels= value from fastcgi_cache_path, e.g. 1:2."
+msgstr "Hodnota levels= z fastcgi_cache_path, napr. 1:2."
+
+#: includes/class-admin.php:157
+msgid "Cache key"
+msgstr "Kľúč cache"
+
+#: includes/class-admin.php:157
+msgid "Supports $scheme, $request_method, $host, $http_host, $request_uri and $uri."
+msgstr "Podporuje $scheme, $request_method, $host, $http_host, $request_uri a $uri."
+
+#: includes/class-admin.php:158
+msgid "Key variants"
+msgstr "Varianty kľúča"
+
+#: includes/class-admin.php:158
+msgid "Optional suffixes appended to the key, one per line, for keys that include cookies. The key without suffix is always purged."
+msgstr "Voliteľné prípony pridané ku kľúču, jedna na riadok, pre kľúče obsahujúce cookies. Kľúč bez prípony sa vymaže vždy."
+
+#: includes/class-admin.php:159
+msgid "Purge mode"
+msgstr "Režim mazania"
+
+#: includes/class-admin.php:159
+msgid "Always purge the entire cache instead of single URLs"
+msgstr "Vždy vymazať celú cache namiesto jednotlivých URL adries"
+
+#: includes/class-admin.php:211
+msgid "Status"
+msgstr "Stav"
+
+#: includes/class-admin.php:214
+msgid "Cache path not found. Purging is disabled."
+msgstr "Cesta ku cache nebola nájdená. Mazanie je vypnuté."
+
+#: includes/class-admin.php:216
+msgid "Cache path is not writable by PHP."
+msgstr "Do cesty ku cache nemôže PHP zapisovať."
+
+#: includes/class-admin.php:218
+msgid "Ready"
+msgstr "Pripravené"
+
+#: includes/class-admin.php:222
+msgid "Cached files"
+msgstr "Súbory v cache"
+
+#: includes/class-admin.php:223
+msgid "Last purge"
+msgstr "Posledné vymazanie"
+
+#. translators: 1: date and time, 2: number of URLs or "entire cache", 3: number of files deleted
+#: includes/class-admin.php:227
+#, php-format
+msgid "%1$s: %2$s, %3$d files deleted"
+msgstr "%1$s: %2$s, odstránené súbory: %3$d"
+
+#: includes/class-admin.php:227
+msgid "entire cache"
+msgstr "celá cache"
+
+#. translators: %d: number of URLs
+#: includes/class-admin.php:227
+#, php-format
+msgid "%d URL"
+msgid_plural "%d URLs"
+msgstr[0] "%d URL adresa"
+msgstr[1] "%d URL adresy"
+msgstr[2] "%d URL adries"
+
+#: includes/class-admin.php:233
+msgid "Purged hosts"
+msgstr "Mazané hostiteľské mená"
+
+#: includes/class-admin.php:239
+msgid "Purge entire cache"
+msgstr "Vymazať celú cache"
+
+#. translators: %s: constant name
+#: includes/class-admin.php:267
+#, php-format
+msgid "Set by the %s constant."
+msgstr "Nastavené konštantou %s."
+
+#: includes/class-admin.php:287
+msgid "Page cache purging"
+msgstr "Mazanie cache stránok"
+
+#. translators: %s: directory
+#: includes/class-admin.php:302
+#, php-format
+msgid "The nginx cache directory %s is writable by PHP."
+msgstr "Do adresára nginx cache %s môže PHP zapisovať."
+
+#. translators: %s: directory
+#: includes/class-admin.php:304
+#, php-format
+msgid "The nginx cache directory %s does not exist or is not writable by PHP, so changed pages stay cached until they expire."
+msgstr "Adresár nginx cache %s neexistuje alebo doň PHP nemôže zapisovať, takže zmenené stránky zostávajú v cache, kým nevypršia."
+
+#: includes/class-admin.php:306
+msgid "The page cache can be purged"
+msgstr "Cache stránok je možné vymazať"
+
+#: includes/class-admin.php:306
+msgid "The page cache cannot be purged"
+msgstr "Cache stránok nie je možné vymazať"
+
+#: includes/class-admin.php:309
+msgid "Performance"
+msgstr "Výkon"
+
+#: includes/class-admin.php:313
+msgid "Page cache settings"
+msgstr "Nastavenia cache stránok"
