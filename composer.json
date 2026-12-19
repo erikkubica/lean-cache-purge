@@ -1,0 +1,22 @@
+{
+    "name": "erikkubica/lean-cache-purge",
+    "description": "Purges the nginx FastCGI page cache when content changes. No nags, no bloat.",
+    "type": "wordpress-plugin",
+    "version": "1.0.0",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "Erik Kubica NetLime",
+            "homepage": "https://erik-kubica.dev"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "composer/installers": "^1.0 || ^2.0"
+    },
+    "homepage": "https://github.com/erikkubica/lean-cache-purge",
+    "support": {
+        "issues": "https://github.com/erikkubica/lean-cache-purge/issues",
+        "source": "https://github.com/erikkubica/lean-cache-purge"
+    }
+}

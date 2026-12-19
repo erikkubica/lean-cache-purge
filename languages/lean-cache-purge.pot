@@ -1,0 +1,191 @@
+# Copyright (C) 2026 Erik Kubica
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-19T17:40:08+01:00\n"
+"Project-Id-Version: Lean Cache Purge 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/erikkubica/lean-cache-purge/issues\n"
+"X-Domain: lean-cache-purge\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: lean-cache-purge.php:3
+msgid "Lean Cache Purge"
+msgstr ""
+
+#. Description of the plugin
+#: lean-cache-purge.php:4
+msgid "Purges the nginx FastCGI page cache when content changes. No nags, no bloat."
+msgstr ""
+
+#. Author of the plugin
+#: lean-cache-purge.php:8
+msgid "Erik Kubica NetLime"
+msgstr ""
+
+#: includes/class-admin.php:60
+msgid "Cache purged"
+msgstr ""
+
+#: includes/class-admin.php:60
+msgid "Purge cache"
+msgstr ""
+
+#: includes/class-admin.php:62
+msgid "Purge the entire page cache"
+msgstr ""
+
+#: includes/class-admin.php:70
+msgid "Purge this page"
+msgstr ""
+
+#: includes/class-admin.php:94
+msgid "Sorry, you are not allowed to do that."
+msgstr ""
+
+#: includes/class-admin.php:114
+msgid "Page cache purged."
+msgstr ""
+
+#: includes/class-admin.php:133
+#: includes/class-admin.php:196
+msgid "Page cache"
+msgstr ""
+
+#: includes/class-admin.php:143
+msgid "Cache path"
+msgstr ""
+
+#: includes/class-admin.php:143
+msgid "Directory from nginx fastcgi_cache_path."
+msgstr ""
+
+#: includes/class-admin.php:144
+msgid "Levels"
+msgstr ""
+
+#: includes/class-admin.php:144
+msgid "The levels= value from fastcgi_cache_path, e.g. 1:2."
+msgstr ""
+
+#: includes/class-admin.php:145
+msgid "Cache key"
+msgstr ""
+
+#: includes/class-admin.php:145
+msgid "Supports $scheme, $request_method, $host, $http_host, $request_uri and $uri."
+msgstr ""
+
+#: includes/class-admin.php:146
+msgid "Key variants"
+msgstr ""
+
+#: includes/class-admin.php:146
+msgid "Optional suffixes appended to the key, one per line, for keys that include cookies. The key without suffix is always purged."
+msgstr ""
+
+#: includes/class-admin.php:147
+msgid "Purge mode"
+msgstr ""
+
+#: includes/class-admin.php:147
+msgid "Always purge the entire cache instead of single URLs"
+msgstr ""
+
+#: includes/class-admin.php:199
+msgid "Status"
+msgstr ""
+
+#: includes/class-admin.php:202
+msgid "Cache path not found. Purging is disabled."
+msgstr ""
+
+#: includes/class-admin.php:204
+msgid "Cache path is not writable by PHP."
+msgstr ""
+
+#: includes/class-admin.php:206
+msgid "Ready"
+msgstr ""
+
+#: includes/class-admin.php:210
+msgid "Cached files"
+msgstr ""
+
+#: includes/class-admin.php:211
+msgid "Last purge"
+msgstr ""
+
+#. translators: 1: date and time, 2: number of URLs or "entire cache", 3: number of files deleted
+#: includes/class-admin.php:215
+#, php-format
+msgid "%1$s: %2$s, %3$d files deleted"
+msgstr ""
+
+#: includes/class-admin.php:215
+msgid "entire cache"
+msgstr ""
+
+#. translators: %d: number of URLs
+#: includes/class-admin.php:215
+#, php-format
+msgid "%d URL"
+msgid_plural "%d URLs"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-admin.php:221
+msgid "Purged hosts"
+msgstr ""
+
+#: includes/class-admin.php:227
+msgid "Purge entire cache"
+msgstr ""
+
+#: includes/class-admin.php:230
+msgid "Settings"
+msgstr ""
+
+#. translators: %s: constant name
+#: includes/class-admin.php:255
+#, php-format
+msgid "Set by the %s constant."
+msgstr ""
+
+#: includes/class-admin.php:275
+msgid "Page cache purging"
+msgstr ""
+
+#. translators: %s: directory
+#: includes/class-admin.php:290
+#, php-format
+msgid "The nginx cache directory %s is writable by PHP."
+msgstr ""
+
+#. translators: %s: directory
+#: includes/class-admin.php:292
+#, php-format
+msgid "The nginx cache directory %s does not exist or is not writable by PHP, so changed pages stay cached until they expire."
+msgstr ""
+
+#: includes/class-admin.php:294
+msgid "The page cache can be purged"
+msgstr ""
+
+#: includes/class-admin.php:294
+msgid "The page cache cannot be purged"
+msgstr ""
+
+#: includes/class-admin.php:297
+msgid "Performance"
+msgstr ""
+
+#: includes/class-admin.php:301
+msgid "Page cache settings"
+msgstr ""
